@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:seeklogo.com)",
+      "WebFetch(domain:www.liblogo.com)",
+      "WebFetch(domain:iru.ru)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
