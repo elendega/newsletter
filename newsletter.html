@@ -10,6 +10,161 @@
             transform: translateY(-2px);
             box-shadow: 0 4px 8px rgba(0,0,0,0.2);
         }
+
+        /* Модальное окно */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0,0,0,0.6);
+        }
+
+        .modal-content {
+            background-color: #fefefe;
+            margin: 5% auto;
+            padding: 0;
+            border: 1px solid #888;
+            border-radius: 8px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        .modal-header {
+            padding: 20px 30px;
+            background-color: #4A90E2;
+            color: white;
+            border-radius: 8px 8px 0 0;
+            position: relative;
+        }
+
+        .modal-header h2 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        .close {
+            color: white;
+            position: absolute;
+            right: 20px;
+            top: 20px;
+            font-size: 32px;
+            font-weight: bold;
+            cursor: pointer;
+            line-height: 1;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #ddd;
+        }
+
+        .modal-body {
+            padding: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 6px;
+            color: #333;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .form-group label .required {
+            color: #E30413;
+            margin-left: 3px;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group input[type="tel"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: #4A90E2;
+            box-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
+        }
+
+        .form-group input[type="email"] {
+            transition: border-color 0.3s ease;
+        }
+
+        .radio-group,
+        .checkbox-group {
+            margin-top: 8px;
+        }
+
+        .radio-group label,
+        .checkbox-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: normal;
+            cursor: pointer;
+        }
+
+        .radio-group input[type="radio"],
+        .checkbox-group input[type="checkbox"] {
+            margin-right: 8px;
+            cursor: pointer;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            background-color: #4A90E2;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .submit-btn:hover {
+            background-color: #2E75C7;
+        }
+
+        .error {
+            color: #E30413;
+            font-size: 12px;
+            margin-top: 4px;
+            display: none;
+        }
+
+        .success-message {
+            display: none;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .success-message h3 {
+            color: #4A90E2;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .success-message p {
+            color: #666;
+            font-size: 16px;
+        }
     </style>
 </head>
 <body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f4f4f4;">
@@ -107,6 +262,52 @@
                         </td>
                     </tr>
 
+                    <!-- Блок "Акции для партнеров" -->
+                    <tr>
+                        <td style="padding: 40px 30px; background-color: #f9f9f9;">
+                            <h2 style="margin: 0 0 30px 0; color: #333333; font-size: 24px; border-bottom: 3px solid #E30413; padding-bottom: 10px;">
+                                Акции для партнеров
+                            </h2>
+
+                            <!-- Акция "Серверуй новый год по-царски" -->
+                            <img src="banner_servery_new_year.jpg" alt="Серверуй новый год по-царски" style="width: 100%; max-width: 540px; border-radius: 8px; display: block; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.15);">
+
+                            <h3 style="margin: 0 0 15px 0; color: #E30413; font-size: 20px; font-weight: bold;">
+                                Серверуй новый год по-царски
+                            </h3>
+                            <p style="margin: 0 0 10px 0; color: #666666; font-size: 13px; line-height: 1.5;">
+                                <strong>Период:</strong> 13 ноября 2025 — 31 января 2026<br>
+                                <strong>Механика:</strong> iRU дарит бонусы Ситилинка за покупку серверов (1 бонус = 1 рубль)
+                            </p>
+                            <p style="margin: 0 0 15px 0; color: #666666; font-size: 13px; line-height: 1.5;">
+                                <strong>Размеры вознаграждений:</strong><br>
+                                • 2 000 бонусов: S2208E, W9105P, W9102E, S9104A<br>
+                                • 5 000 бонусов: G2208IG3, G2212IG3, G2212AG3, G2212P, G2225P и др.<br>
+                                • 10 000 бонусов: G2212IG4, G2212AG4, G2224IG4, G4236IG4
+                            </p>
+                            <a href="https://iru.ru/press-center/read/serveruj-novyj-god-pocarski/" style="display: inline-block; padding: 12px 25px; background-color: #E30413; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 14px; font-weight: bold;">
+                                Подробнее об акции
+                            </a>
+
+                            <!-- Акция "Золотой кешбэк" -->
+                            <img src="banner_golden_cashback.jpg" alt="Золотой кешбэк на закупку моноблоков" style="width: 100%; max-width: 540px; border-radius: 8px; display: block; margin: 40px 0 20px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.15);">
+
+                            <h3 style="margin: 0 0 15px 0; color: #E30413; font-size: 20px; font-weight: bold;">
+                                Золотой кешбэк на закупку моноблоков
+                            </h3>
+                            <p style="margin: 0 0 10px 0; color: #666666; font-size: 13px; line-height: 1.5;">
+                                <strong>Период:</strong> 1 ноября 2025 — 31 декабря 2025 года<br>
+                                <strong>Механика:</strong> 1% от суммы закупки любых моноблоков iRU бонусами Ситилинка
+                            </p>
+                            <p style="margin: 0 0 15px 0; color: #666666; font-size: 13px; line-height: 1.5;">
+                                <strong>Условия:</strong> Доступна всем партнерам Merlion, кроме самого "Ситилинка". Обязательна регистрация на b2b-портале. Участвуют все модели моноблоков iRU.
+                            </p>
+                            <a href="https://iru.ru/press-center/read/zolotoj-keshbek/" style="display: inline-block; padding: 12px 25px; background-color: #E30413; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 14px; font-weight: bold;">
+                                Подробнее об акции
+                            </a>
+                        </td>
+                    </tr>
+
                     <!-- Футер -->
                     <tr>
                         <td style="background-color: #f8f8f8; padding: 30px; text-align: center; border-top: 1px solid #e0e0e0;">
@@ -119,9 +320,351 @@
                         </td>
                     </tr>
 
+                    <!-- Блок социальных сетей и коммуникации -->
+                    <tr>
+                        <td style="background-color: #3a3a3a; padding: 30px 20px; text-align: center;">
+                            <p style="margin: 0 0 20px 0; color: #ffffff; font-size: 16px; font-weight: bold;">
+                                Подпишитесь на нас:
+                            </p>
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom: 25px;">
+                                <tr>
+                                    <td align="center">
+                                        <!-- Подписка -->
+                                        <a href="javascript:void(0)" onclick="openSubscriptionModal()" style="display: inline-flex; align-items: center; justify-content: center; margin: 0 15px; padding: 8px; background-color: transparent; color: #ffffff; text-decoration: none; cursor: pointer;">
+                                            <svg width="32" height="32" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                                <circle cx="12" cy="12" r="10" fill="white"/>
+                                                <path fill="#3a3a3a" d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/>
+                                            </svg>
+                                        </a>
+                                        <!-- VK -->
+                                        <a href="https://vk.com/club27626707" style="display: inline-flex; align-items: center; justify-content: center; margin: 0 15px; padding: 8px; background-color: transparent; color: #ffffff; text-decoration: none;">
+                                            <svg width="32" height="32" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                                <circle cx="12" cy="12" r="10" fill="white"/>
+                                                <path fill="#3a3a3a" d="M12.785 16.241s.288-.032.436-.189c.136-.145.132-.416.132-.416s-.019-1.266.57-1.453c.58-.184 1.327 1.224 2.119 1.766.599.41 1.055.32 1.055.32l2.12-.03s1.108-.068.583-.94c-.043-.072-.307-.645-1.577-1.825-1.33-1.235-1.15-1.035.45-3.17.973-1.3 1.362-2.093 1.24-2.433-.116-.324-.833-.238-.833-.238l-2.386.015s-.177-.024-.308.054c-.128.077-.21.257-.21.257s-.376.999-.877 1.85c-1.057 1.794-1.48 1.89-1.653 1.777-.402-.261-.302-1.05-.302-1.61 0-1.75.265-2.48-.517-2.668-.26-.062-.451-.103-1.116-.11-.853-.008-1.576.003-1.985.203-.272.133-.482.43-.354.448.158.021.516.097.706.356.245.335.237 1.09.237 1.09s.141 2.062-.33 2.318c-.323.176-.767-.183-1.72-1.817-.488-.84-.857-1.77-.857-1.77s-.071-.174-.198-.267c-.154-.114-.37-.15-.37-.15l-2.267.015s-.34.01-.465.157c-.111.131-.009.402-.009.402s1.766 4.13 3.767 6.215c1.835 1.913 3.918 1.787 3.918 1.787h.945z"/>
+                                            </svg>
+                                        </a>
+                                        <!-- Telegram -->
+                                        <a href="https://t.me/iru_info" style="display: inline-flex; align-items: center; justify-content: center; margin: 0 15px; padding: 8px; background-color: transparent; color: #ffffff; text-decoration: none;">
+                                            <svg width="32" height="32" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.95 1.24-5.51 3.64-.52.36-.99.53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.37-.48 1.02-.73 3.99-1.74 6.66-2.89 8-3.45 3.82-1.58 4.61-1.85 5.13-1.86.11 0 .37.03.54.17.14.12.18.28.2.41.01.09.03.32.01.49z"/>
+                                            </svg>
+                                        </a>
+                                        <!-- Rutube -->
+                                        <a href="https://rutube.ru/channel/41387625/" style="display: inline-flex; align-items: center; justify-content: center; margin: 0 15px; padding: 8px; background-color: transparent; color: #ffffff; text-decoration: none;">
+                                            <svg width="32" height="32" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0C.488 3.45.029 5.804 0 12c.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0C23.512 20.55 23.971 18.196 24 12c-.029-6.185-.484-8.549-4.385-8.816zM9 16V8l8 3.993L9 16z"/>
+                                            </svg>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Кнопки коммуникации -->
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td align="center">
+                                        <!-- Сайт -->
+                                        <a href="https://iru.ru" style="display: inline-flex; align-items: center; justify-content: center; margin: 0 10px; padding: 12px 20px; background-color: #555555; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 14px;">
+                                            <span style="display: flex; align-items: center; margin-right: 6px; font-size: 18px; color: #ffffff; filter: grayscale(1);">◉</span>
+                                            <span>Сайт</span>
+                                        </a>
+                                        <!-- Email -->
+                                        <a href="mailto:info@iru.ru" style="display: inline-flex; align-items: center; justify-content: center; margin: 0 10px; padding: 12px 20px; background-color: #555555; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 14px;">
+                                            <span style="display: flex; align-items: center; margin-right: 6px; font-size: 18px; color: #ffffff;">✉</span>
+                                            <span>Написать</span>
+                                        </a>
+                                        <!-- Телефон -->
+                                        <a href="tel:88003010367" style="display: inline-flex; align-items: center; justify-content: center; margin: 0 10px; padding: 12px 20px; background-color: #555555; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 14px;">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" style="display: flex; margin-right: 6px; transform: rotate(15deg); flex-shrink: 0;" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M3 5C3 3.89543 3.89543 3 5 3H8L10 8L8 10C9 12 12 15 14 16L16 14L21 16V19C21 20.1046 20.1046 21 19 21C10.7157 21 3 13.2843 3 5Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            </svg>
+                                            <span>8-800-301-03-67</span>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
                 </table>
             </td>
         </tr>
     </table>
+
+    <!-- Модальное окно формы подписки -->
+    <div id="subscriptionModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close">&times;</span>
+                <h2>Подписка на рассылку</h2>
+            </div>
+            <div class="modal-body">
+                <form id="subscriptionForm" action="https://formsubmit.co/rudenk@mail.ru" method="POST">
+                    <!-- Скрытые поля для настройки FormSubmit -->
+                    <input type="hidden" name="_subject" value="Новая подписка на рассылку iRU">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="text" name="_honey" style="display:none">
+
+                    <!-- Фамилия (обязательное) -->
+                    <div class="form-group">
+                        <label>Фамилия<span class="required">*</span></label>
+                        <input type="text" id="lastName" name="Фамилия" maxlength="50" required>
+                        <div class="error" id="lastNameError">Пожалуйста, введите фамилию</div>
+                    </div>
+
+                    <!-- Имя (обязательное) -->
+                    <div class="form-group">
+                        <label>Имя<span class="required">*</span></label>
+                        <input type="text" id="firstName" name="Имя" maxlength="50" required>
+                        <div class="error" id="firstNameError">Пожалуйста, введите имя</div>
+                    </div>
+
+                    <!-- Отчество (необязательное) -->
+                    <div class="form-group">
+                        <label>Отчество</label>
+                        <input type="text" id="middleName" name="Отчество" maxlength="50">
+                    </div>
+
+                    <!-- Пол (обязательное) -->
+                    <div class="form-group">
+                        <label>Пол<span class="required">*</span></label>
+                        <div class="radio-group">
+                            <label>
+                                <input type="radio" name="Пол" value="Мужской" required> Мужской
+                            </label>
+                            <label>
+                                <input type="radio" name="Пол" value="Женский"> Женский
+                            </label>
+                        </div>
+                        <div class="error" id="genderError">Пожалуйста, выберите пол</div>
+                    </div>
+
+                    <!-- E-mail (обязательное) -->
+                    <div class="form-group">
+                        <label>E-mail<span class="required">*</span></label>
+                        <input type="email" id="email" name="Email" placeholder="example@domain.com" maxlength="50" required>
+                        <div class="error" id="emailError">Пожалуйста, введите корректный e-mail (example@domain.com)</div>
+                    </div>
+
+                    <!-- Номер телефона (необязательное) -->
+                    <div class="form-group">
+                        <label>Номер телефона</label>
+                        <input type="tel" id="phone" name="Телефон" placeholder="+7 (999) 999-99-99">
+                    </div>
+
+                    <!-- Профайл (обязательное) -->
+                    <div class="form-group">
+                        <label>Укажите ваш профайл<span class="required">*</span></label>
+                        <div class="radio-group">
+                            <label>
+                                <input type="radio" name="Профайл" value="Представитель ИТ-компании или оптовой" required> Представитель ИТ-компании или оптовой
+                            </label>
+                            <label>
+                                <input type="radio" name="Профайл" value="Представитель розничной компании"> Представитель розничной компании
+                            </label>
+                            <label>
+                                <input type="radio" name="Профайл" value="Обычный пользователь компьютерного оборудования"> Обычный пользователь компьютерного оборудования
+                            </label>
+                            <label>
+                                <input type="radio" name="Профайл" value="Представитель СМИ"> Представитель СМИ
+                            </label>
+                        </div>
+                        <div class="error" id="profileError">Пожалуйста, выберите профайл</div>
+                    </div>
+
+                    <!-- Согласие на обработку персональных данных (обязательное) -->
+                    <div class="form-group">
+                        <div class="checkbox-group">
+                            <label>
+                                <input type="checkbox" id="consent" name="consent" required>
+                                Я даю согласие на обработку моих персональных данных в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных»
+                            </label>
+                        </div>
+                        <div class="error" id="consentError">Необходимо дать согласие на обработку персональных данных</div>
+                    </div>
+
+                    <!-- Кнопка отправки -->
+                    <button type="submit" class="submit-btn">Отправить форму</button>
+                </form>
+
+                <!-- Сообщение об успешной подписке -->
+                <div class="success-message" id="successMessage">
+                    <h3>Благодарим вас за подписку!</h3>
+                    <p>Мы будем держать вас в курсе наших новинок и специальных предложений.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Получаем элементы
+        const modal = document.getElementById('subscriptionModal');
+        const closeBtn = document.querySelector('.close');
+        const form = document.getElementById('subscriptionForm');
+        const successMessage = document.getElementById('successMessage');
+
+        // Функция открытия модального окна
+        function openModal() {
+            modal.style.display = 'block';
+        }
+
+        // Функция закрытия модального окна
+        function closeModal() {
+            modal.style.display = 'none';
+            form.reset();
+            form.style.display = 'block';
+            successMessage.style.display = 'none';
+            // Скрыть все сообщения об ошибках
+            document.querySelectorAll('.error').forEach(error => {
+                error.style.display = 'none';
+            });
+        }
+
+        // Закрытие при клике на крестик
+        closeBtn.onclick = closeModal;
+
+        // Закрытие при клике вне модального окна
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+
+        // Валидация и отправка формы
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Скрыть все предыдущие ошибки
+            document.querySelectorAll('.error').forEach(error => {
+                error.style.display = 'none';
+            });
+
+            let isValid = true;
+
+            // Проверка фамилии
+            const lastName = document.getElementById('lastName');
+            if (!lastName.value.trim()) {
+                document.getElementById('lastNameError').style.display = 'block';
+                isValid = false;
+            }
+
+            // Проверка имени
+            const firstName = document.getElementById('firstName');
+            if (!firstName.value.trim()) {
+                document.getElementById('firstNameError').style.display = 'block';
+                isValid = false;
+            }
+
+            // Проверка пола
+            const gender = document.querySelector('input[name="Пол"]:checked');
+            if (!gender) {
+                document.getElementById('genderError').style.display = 'block';
+                isValid = false;
+            }
+
+            // Проверка email
+            const email = document.getElementById('email');
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!email.value.trim() || !emailRegex.test(email.value)) {
+                document.getElementById('emailError').style.display = 'block';
+                isValid = false;
+            }
+
+            // Проверка профайла
+            const profile = document.querySelector('input[name="Профайл"]:checked');
+            if (!profile) {
+                document.getElementById('profileError').style.display = 'block';
+                isValid = false;
+            }
+
+            // Проверка согласия на обработку данных
+            const consent = document.getElementById('consent');
+            if (!consent.checked) {
+                document.getElementById('consentError').style.display = 'block';
+                isValid = false;
+            }
+
+            // Если форма валидна - отправляем через AJAX
+            if (isValid) {
+                const formData = new FormData(form);
+
+                // Отправка данных через fetch
+                fetch(form.action, {
+                    method: 'POST',
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                })
+                .then(response => {
+                    if (response.ok) {
+                        // Показать сообщение об успехе
+                        form.style.display = 'none';
+                        successMessage.style.display = 'block';
+
+                        // Закрыть модальное окно через 3 секунды
+                        setTimeout(closeModal, 3000);
+                    } else {
+                        alert('Произошла ошибка при отправке формы. Пожалуйста, попробуйте еще раз.');
+                    }
+                })
+                .catch(error => {
+                    console.error('Ошибка:', error);
+                    alert('Произошла ошибка при отправке формы. Пожалуйста, попробуйте еще раз.');
+                });
+            }
+        });
+
+        // Маска для email
+        const emailInput = document.getElementById('email');
+
+        emailInput.addEventListener('input', function(e) {
+            let value = e.target.value;
+
+            // Удаляем все недопустимые символы (оставляем только буквы, цифры, @, ., -, _)
+            value = value.replace(/[^a-zA-Z0-9@.\-_]/g, '');
+
+            // Проверяем количество символов @
+            const atCount = (value.match(/@/g) || []).length;
+
+            // Если больше одного @, удаляем лишние
+            if (atCount > 1) {
+                const parts = value.split('@');
+                value = parts[0] + '@' + parts.slice(1).join('');
+            }
+
+            e.target.value = value;
+
+            // Визуальная обратная связь при вводе
+            if (value.length > 0) {
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (emailRegex.test(value)) {
+                    e.target.style.borderColor = '#4CAF50';
+                    document.getElementById('emailError').style.display = 'none';
+                } else {
+                    e.target.style.borderColor = '#ddd';
+                }
+            }
+        });
+
+        emailInput.addEventListener('blur', function(e) {
+            const value = e.target.value;
+            if (value.length > 0) {
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(value)) {
+                    e.target.style.borderColor = '#E30413';
+                } else {
+                    e.target.style.borderColor = '#4CAF50';
+                }
+            } else {
+                e.target.style.borderColor = '#ddd';
+            }
+        });
+
+        // Экспортируем функцию для использования в кнопке подписки
+        window.openSubscriptionModal = openModal;
+    </script>
+
 </body>
 </html>
